@@ -1,0 +1,163 @@
+{
+  "version": 2,
+  "image_size": "256x256",
+  "format": "webp",
+  "count": 25,
+  "notes": [
+    "各画像は元のカード全体を正方形キャンバス内に縮小配置しています。正方形に切り抜いていないため、耳・頭・足先などが切れにくい構成です。",
+    "画像内の日本語ラベルはイラストに含まれています。",
+    "猫種名は画像内ラベルに基づく表示名です。"
+  ],
+  "cats": [
+    {
+      "id": "cat_01",
+      "file": "cat_01.webp",
+      "name": "マンチカン",
+      "rarity": "normal"
+    },
+    {
+      "id": "cat_02",
+      "file": "cat_02.webp",
+      "name": "アメリカンショートヘア",
+      "rarity": "normal"
+    },
+    {
+      "id": "cat_03",
+      "file": "cat_03.webp",
+      "name": "スコティッシュフォールド",
+      "rarity": "normal"
+    },
+    {
+      "id": "cat_04",
+      "file": "cat_04.webp",
+      "name": "ブリティッシュショートヘア",
+      "rarity": "normal"
+    },
+    {
+      "id": "cat_05",
+      "file": "cat_05.webp",
+      "name": "ラグドール",
+      "rarity": "normal"
+    },
+    {
+      "id": "cat_06",
+      "file": "cat_06.webp",
+      "name": "ノルウェージャンフォレストキャット",
+      "rarity": "normal"
+    },
+    {
+      "id": "cat_07",
+      "file": "cat_07.webp",
+      "name": "メインクーン",
+      "rarity": "normal"
+    },
+    {
+      "id": "cat_08",
+      "file": "cat_08.webp",
+      "name": "ロシアンブルー",
+      "rarity": "normal"
+    },
+    {
+      "id": "cat_09",
+      "file": "cat_09.webp",
+      "name": "ペルシャ",
+      "rarity": "normal"
+    },
+    {
+      "id": "cat_10",
+      "file": "cat_10.webp",
+      "name": "エキゾチックショートヘア",
+      "rarity": "normal"
+    },
+    {
+      "id": "cat_11",
+      "file": "cat_11.webp",
+      "name": "サイベリアン",
+      "rarity": "normal"
+    },
+    {
+      "id": "cat_12",
+      "file": "cat_12.webp",
+      "name": "ベンガル",
+      "rarity": "normal"
+    },
+    {
+      "id": "cat_13",
+      "file": "cat_13.webp",
+      "name": "アビシニアン",
+      "rarity": "normal"
+    },
+    {
+      "id": "cat_14",
+      "file": "cat_14.webp",
+      "name": "シャム",
+      "rarity": "normal"
+    },
+    {
+      "id": "cat_15",
+      "file": "cat_15.webp",
+      "name": "ソマリ",
+      "rarity": "normal"
+    },
+    {
+      "id": "cat_16",
+      "file": "cat_16.webp",
+      "name": "バーマン",
+      "rarity": "normal"
+    },
+    {
+      "id": "cat_17",
+      "file": "cat_17.webp",
+      "name": "スフィンクス",
+      "rarity": "normal"
+    },
+    {
+      "id": "cat_18",
+      "file": "cat_18.webp",
+      "name": "デボンレックス",
+      "rarity": "normal"
+    },
+    {
+      "id": "cat_19",
+      "file": "cat_19.webp",
+      "name": "キンカロー",
+      "rarity": "normal"
+    },
+    {
+      "id": "cat_20",
+      "file": "cat_20.webp",
+      "name": "ミヌエット",
+      "rarity": "normal"
+    },
+    {
+      "id": "cat_21",
+      "file": "cat_21.webp",
+      "name": "にゃんこ大戦争風バトル猫（シークレット）",
+      "rarity": "secret"
+    },
+    {
+      "id": "cat_22",
+      "file": "cat_22.webp",
+      "name": "王様にゃんこ（レア）",
+      "rarity": "rare"
+    },
+    {
+      "id": "cat_23",
+      "file": "cat_23.webp",
+      "name": "宇宙にゃんこ（レア）",
+      "rarity": "rare"
+    },
+    {
+      "id": "cat_24",
+      "file": "cat_24.webp",
+      "name": "にゃんこ忍者（シークレット）",
+      "rarity": "secret"
+    },
+    {
+      "id": "cat_25",
+      "file": "cat_25.webp",
+      "name": "天使にゃんこ（シークレット）",
+      "rarity": "secret"
+    }
+  ]
+}
