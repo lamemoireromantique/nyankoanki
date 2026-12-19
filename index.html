@@ -74,7 +74,7 @@ footer{text-align:center;margin-top:18px;font-size:12px;opacity:.7}
 <div class="bubble" id="rewardText">🍚 15問クリアでごはんをあげよう！ そのあとは一緒にあそべるよ</div>
 <div class="panel">
 <h2>📚 今日のミックス問題</h2>
-<button class="big pink" style="width:100%" onclick="startDailyQuiz()">🐾 理科・社会から今日の15問に挑戦！</button>
+<button id="dailyQuizButton" class="big pink" style="width:100%" type="button">🐾 理科・社会から今日の15問に挑戦！</button>
 <p class="note">挑戦するたびに理科・社会から新しい15問を出題するよ。前日のまちがい・復習問題と、まだ解いていない問題をミックス！選択肢の順番も毎回シャッフル。13問以上正解で+1枚、15問全問正解ならさらに+1枚！</p>
 <div class="bubble" id="ticketStatus">🎟️ ガチャ券：0枚</div>
 <button class="action alt" onclick="openGacha()">🎁 ガチャをひく</button>
@@ -209,4 +209,6 @@ async function saveQuestion(){let opts=[wrong1.value.trim(),wrong2.value.trim(),
 const oldShow=show;function show(id){document.querySelectorAll('main>section').forEach(x=>x.classList.add('hidden'));document.getElementById(id).classList.remove('hidden');if(id==='list')renderList();if(id==='stats')renderStats();if(id==='home')renderHome();window.scrollTo(0,0);}
 
 Object.assign(window,{nyDaily,renderHome,launchSession,startDailyQuiz,nextQuestion,grade,finishQuiz,catUrl,openGacha,drawGacha,openCatBook,compressQuestionImage,saveQuestion,show});
+const dailyButton=document.getElementById('dailyQuizButton');
+if(dailyButton)dailyButton.addEventListener('click',()=>{try{startDailyQuiz();}catch(error){console.error('今日の15問の起動エラー',error);alert('今日の15問を開けませんでした。エラー：'+(error&&error.message?error.message:String(error)));}});
 })();</script></body></html>
