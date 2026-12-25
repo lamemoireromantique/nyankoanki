@@ -190,18 +190,17 @@ if(Array.isArray(existingIds)&&existingIds.length){
  const byId=new Map(all.map(q=>[q.id,q]));
  selected=existingIds.map(id=>byId.get(id)).filter(Boolean);
 }
- const usedToday=new Set(data.daily.usedQuestionIds||[]);const unused=all.filter(q=>!usedToday.has(q.id));const source=unused.length>=15?unused:all;
 if(!selected.length){
  const shuffle=a=>{for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
  const latest=new Map();data.history.forEach(h=>latest.set(h.id,h));
  const priority=q=>{const label=String(q.unit||'')+' '+String(q.source||'');if(q.subject==='社会'&&/4年\s*上/.test(label))return 0;if(q.subject==='社会'&&/4年\s*下/.test(label))return 1;if(q.subject==='理科'&&/5年\s*上/.test(label))return 2;return 3};
  const rank=a=>[0,1,2,3].flatMap(n=>shuffle(a.filter(q=>priority(q)===n)));
- const wrong=source.filter(q=>latest.get(q.id)?.grade==='wrong');
- const unseen=source.filter(q=>(Number(q.attempts)||0)===0&&!latest.has(q.id));
- const due=source.filter(q=>!wrong.includes(q)&&!unseen.includes(q)&&((q.due&&q.due<=today())||latest.get(q.id)?.grade==='unsure'));
+ const wrong=all.filter(q=>latest.get(q.id)?.grade==='wrong');
+ const unseen=all.filter(q=>(Number(q.attempts)||0)===0&&!latest.has(q.id));
+ const due=all.filter(q=>!wrong.includes(q)&&!unseen.includes(q)&&((q.due&&q.due<=today())||latest.get(q.id)?.grade==='unsure'));
  const take=(arr,count)=>{const remaining=rank(arr.filter(q=>!selected.some(x=>x.id===q.id)));selected.push(...remaining.slice(0,count));};
  take(wrong,5);take(unseen,6);take(due,4);
- if(selected.length<15){const rest=source.filter(q=>!selected.some(x=>x.id===q.id));selected.push(...rank(rest).slice(0,15-selected.length));}
+ if(selected.length<15){const rest=all.filter(q=>!selected.some(x=>x.id===q.id));selected.push(...rank(rest).slice(0,15-selected.length));}
  selected=selected.slice(0,15);
  data.daily.questionIds=selected.map(q=>q.id);
 }else{
